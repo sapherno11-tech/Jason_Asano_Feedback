@@ -1,0 +1,42 @@
+name: Feedback or feature suggestion
+description: Share gameplay feedback, balance concerns or new ideas.
+title: '[Feedback] '
+labels: ['enhancement']
+body:
+  - type: dropdown
+    id: category
+    attributes:
+      label: Feedback category
+      options:
+        - General experience
+        - Balance or difficulty
+        - Essence abilities
+        - Familiars
+        - Progression or quests
+        - Multiplayer
+        - Visuals or audio
+        - Interface or accessibility
+        - Feature request
+        - Other
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Mod version (if known)
+  - type: textarea
+    id: feedback
+    attributes:
+      label: Your feedback
+      description: Tell us what worked well, what could improve, or what you would like to see.
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Suggested change and why (optional)
+  - type: textarea
+    id: context
+    attributes:
+      label: Additional context (optional)
+      description: Solo or multiplayer, difficulty, stage, rank, items or relevant examples. Please omit personal information.
