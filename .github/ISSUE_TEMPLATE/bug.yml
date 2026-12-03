@@ -1,0 +1,78 @@
+name: Bug or compatibility report
+description: Report an issue, including multiplayer problems.
+title: '[Bug] '
+labels: ['bug']
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Search existing issues before reporting. New reports are unverified until reviewed. Reports are public; redact personal information, tokens and private server details from logs and attachments.
+  - type: input
+    id: version
+    attributes:
+      label: Jason Asano mod version
+      placeholder: 'e.g. 1.0.2'
+    validations:
+      required: true
+  - type: dropdown
+    id: mode
+    attributes:
+      label: Game mode
+      options:
+        - Single-player
+        - Multiplayer — host
+        - Multiplayer — joining client
+        - Multiplayer — both host and client
+        - Not sure
+    validations:
+      required: true
+  - type: dropdown
+    id: mechanic
+    attributes:
+      label: Affected mechanic
+      options:
+        - Essence abilities or afflictions
+        - Familiars
+        - Rank progression or milestones
+        - Quests or party system
+        - Unlocks or saved progression
+        - Interface or controls
+        - Visual effects or performance
+        - Installation, loading or mod compatibility
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: What happened?
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect to happen?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: Include stage, abilities, items, and whether the problem happens consistently. If unknown, say so.
+    validations:
+      required: true
+  - type: textarea
+    id: multiplayer
+    attributes:
+      label: Multiplayer details (if applicable)
+      description: Number of players, host and client versions, who experiences the problem, and whether it also happens solo.
+  - type: textarea
+    id: environment
+    attributes:
+      label: Game version, DLC and other mods
+      description: Include your mod list or a shareable profile code, and note whether the issue occurs with only Jason and its required dependencies.
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Logs, screenshots or video (optional)
+      description: Attach relevant BepInEx logs or images after removing private details. For multiplayer, host and client logs are useful.
